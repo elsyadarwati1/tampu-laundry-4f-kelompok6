@@ -1,0 +1,105 @@
+:root {
+    --primary: hsl(313, 86%, 67%);
+    --light: #f9fdfc;
+    --dark: #091314;
+}
+
+html, body {
+    height: 100%;
+    margin: 0;
+    font-family: Arial, Helvetica, sans-serif;
+    background: var(--light);
+    color: #fdfbfb;
+}
+
+.bg-full {
+    position: fixed;
+    inset: 0;
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    filter: brightness(1) contrast(1.05); 
+    z-index: -2;
+}
+
+.overlay {
+    position: fixed;
+    inset: 0;
+    background: rgba(250, 3, 180, 0.957); 
+    z-index: -1;
+}
+
+.container-card {
+    position: relative;
+    z-index: 2;
+    padding-top: 60px;
+}
+
+.form-transparent {
+    background: rgba(228, 62, 170, 0.998); 
+    backdrop-filter: blur(6px);
+    padding: 20px;
+    border-radius: 8px;
+    border: 1px solid rgba(254, 254, 254, 0.995);
+    color: #fffefe;
+}
+
+.sidebar {
+    position: fixed;
+    left: 0;
+    top: 0;
+    bottom: 0;
+    width: 220px;
+    background: rgba(240, 78, 156, 0.909); 
+    padding-top: 16px;
+    color: #fa03b0;
+    z-index: 10;
+}
+
+.sidebar a {
+    display: block;
+    padding: 12px 18px;
+    color: #fefdfdf7;
+    text-decoration: none;
+    transition: background 0.2s;
+}
+
+.sidebar a:hover {
+    background: rgba(255, 255, 255, 0.1);
+}
+
+.content {
+    margin-left: 240px;
+    padding: 24px;
+}
+
+.logo-small {
+    position: fixed;
+    left: 12px;
+    top: 12px;
+    z-index: 20;
+}
+
+.header-text {
+    color: #070909;
+    text-shadow: 0 2px 6px rgba(14, 122, 21, 0.4);
+}
+
+.table-card {
+    background: rgba(255, 255, 255, 0.95); 
+    padding: 16px;
+    border-radius: 8px;
+    color: #000;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+}
+
+.btn-custom {
+    background: var(--primary);
+    color: #fa02a3;
+    border: none;
+    transition: opacity 0.2s;
+}
+
+.btn-custom:hover {
+    opacity: 0.9;
+}
